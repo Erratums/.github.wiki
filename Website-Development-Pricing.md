@@ -1,4 +1,3 @@
-**Dear Customer,**
 
 We are pleased to offer the following **Website Development Plans** to suit your needs:
 
