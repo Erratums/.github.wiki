@@ -15,7 +15,7 @@ We are pleased to offer the following **Website Development Plans** to suit your
 | **SEO Support**   | 20 hours of SEO Support                     | 40 hours of SEO Support                    | 80 hours of SEO Support                       |
 | **SEO URLs**      | 50 URLs with different SEO data (INR 50 for each additional URL) | Unlimited SEO URLs with different SEO data | Unlimited SEO URLs with different SEO data    |
 | **Advanced SEO Optimization** | ❌ | ❌ | ✔️ All Pages
-| **IMSDesk License** | ❌                                         | ✔️ [imsdesk.com](https://imsdesk.com)      | ✔️ [imsdesk.com](https://imsdesk.com)         |
+| **[IMSDesk](https://imsdesk.com) License** | ❌                                         | ✔️      | ✔️          |
 | **Blog Pages**    | ❌                                          | Unlimited Blog Pages                       | Unlimited Blog Pages                          |
 | **Additional Pages** | INR 350/hour                               | INR 250/hour                               | INR 250/hour                                  |
 | **Tech Support**  | Standard Tech Support (Business hours)     | Premium Tech Support (Business hours)      | Premium Tech Support          |
