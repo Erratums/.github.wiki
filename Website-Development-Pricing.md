@@ -20,7 +20,4 @@ We are pleased to offer the following **Website Development Plans** to suit your
 | **Additional Pages** | INR 350/hour                               | INR 250/hour                               | INR 250/hour                                  |
 | **Tech Support**  | Standard Tech Support (Business hours)     | Premium Tech Support (Business hours)      | Premium Tech Support          |
 
----
 
-**Thank you!**  
-*Erratum Solutions Pvt Ltd*
