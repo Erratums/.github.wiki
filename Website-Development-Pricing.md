@@ -7,12 +7,12 @@ We are pleased to offer the following **Website Development Plans** to suit your
 | **Pages**         | Upto 10 Pages                               | Upto 20 Pages                              | Upto 50 Pages                                 |
 | **Theme**         | Standard Themes                               | Business Themes                              | Premium Themes                                 |
 | **SSL Certificate** | ✔️                                         | ✔️                                          | ✔️                                           |
-| **Support**       | 6-week Support                              | 8-week Support                             | 12-week Support                               |
+| **Support**       | 6-week | 8-week | 12-week |
 | **Live Chat/WhatsApp** | ✔️                                      | ✔️                                          | ✔️                                           |
 | **Email Accounts** | 4 Email Accounts (**3GB/account**)             | 4 Email Accounts (**3GB/account**)             | 4 Email Accounts (**5GB/account**) + External email integration |
 | **Marketing Integration & Automation** | ✔️ Google & Bing Listings <br> ✔️ Sitemap Generator <br> ✔️ Google AdSense <br> ✔️ Google Analytics <br> ❌ Schema Markups <br> ❌ Canonical Links | ✔️ Google & Bing Listings <br> ✔️ Sitemap Generator <br> ✔️ Google AdSense <br> ✔️ Google Analytics <br> ✔️ Schema Markups <br> ❌ Canonical Links | ✔️ Google & Bing Listings <br> ✔️ Sitemap Generator <br> ✔️ Google AdSense <br> ✔️ Google Analytics <br> ✔️ Schema Markups <br> ✔️ Canonical Links |
-| **SEO Modules**   | ✔️                                         | ✔️                                          | ✔️                                           |
-| **SEO Support**   | 20 hours of SEO Support                     | 40 hours of SEO Support                    | 80 hours of SEO Support                       |
+| **SEO Modules**   | ✔️                                         | ✔️                                          | ✔️ Advanced                                           |
+| **SEO Support**   | 20 hours                     | 40 hours                  | 80 hours                      |
 | **SEO URLs**      | 50 URLs with different SEO data (INR 50 for each additional URL) | Unlimited SEO URLs with different SEO data | Unlimited SEO URLs with different SEO data    |
 | **Advanced SEO Optimization** | ❌ | ❌ | ✔️ All Pages
 | **[IMSDesk](https://imsdesk.com) License** | ❌                                         | ✔️      | ✔️          |
