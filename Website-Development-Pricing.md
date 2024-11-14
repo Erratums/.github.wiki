@@ -3,7 +3,7 @@ We are pleased to offer the following **Website Development Plans** to suit your
 
 | **Plan**          | **Standard Plan**                           | **Business Plan**                          | **Premium Plan**                              |
 |-------------------|---------------------------------------------|--------------------------------------------|-----------------------------------------------|
-| **Price**         | INR 34,999 *(INR 3,000/year from 2nd year)* | INR 44,999 *(INR 6,000/year from 2nd year)*| INR 69,999 *(INR 7,500/year from 2nd year)*   |
+| **Price**         | **INR 34,999** _(INR 3,000/year from 2nd year)_ | **INR 44,999** _(INR 6,000/year from 2nd year)_ | **INR 69,999** _(INR 7,500/year from 2nd year)_   |
 | **Pages**         | Upto 10 Pages                               | Upto 20 Pages                              | Upto 50 Pages                                 |
 | **Theme**         | Standard Themes                               | Business Themes                              | Premium Themes                                 |
 | **SSL Certificate** | ✔️                                         | ✔️                                          | ✔️                                           |
